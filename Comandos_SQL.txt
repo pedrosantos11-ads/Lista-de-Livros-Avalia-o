@@ -1,0 +1,15 @@
+USE biblioteca;
+
+CREATE TABLE Livros (
+    codigo INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(150) NOT NULL,
+    autor VARCHAR(150) NOT NULL,
+    ano_publicacao INT NOT NULL,
+    quantidade_disponivel INT NOT NULL
+);
+
+INSERT INTO Livros (titulo, autor, ano_publicacao, quantidade_disponivel) VALUES
+('O Nome do Vento', 'Patrick Rothfuss', 2007, 2),
+('Senhor dos Anéis', 'J. R. R. Tolkien', 1954, 5),
+('Confissões', 'Santo Agostinho', 397, 1),
+('Diário de um Banana', 'Jeff Kinney', 2007, 10);
